@@ -12,7 +12,7 @@ header{background:#102039;color:#fff;padding:24px max(20px,calc((100vw - 880px)/
 header h1{margin:0 0 5px;font-size:clamp(24px,4vw,32px);letter-spacing:-.7px}
 header p{margin:0;color:#bac9dd;font-size:15px}
 main{max-width:920px;margin:36px auto;padding:0 20px}
-.links{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 a.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:white;border:1px solid #dbe4ef;border-radius:16px;padding:26px;min-height:225px;box-shadow:0 6px 18px #1020390a;transition:transform .15s,border-color .15s}
 a.card:hover{transform:translateY(-3px);border-color:#899fc0}
 a.card:focus-visible{outline:3px solid #195fc6;outline-offset:4px}
@@ -22,6 +22,9 @@ h2{font-size:23px;letter-spacing:-.7px;margin:20px 0 8px}
 .description{color:#64748b;margin:0 0 24px;line-height:1.6}
 .go{margin-top:auto;background:#195fc6;color:#fff;border-radius:9px;padding:12px 14px;text-align:center;font-weight:750}
 .teacher .go{background:#102039}
+.scoreboard .symbol{background:#fff1db;color:#a96013}
+.scoreboard .go{background:#147554}
+@media(max-width:840px){.links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){main{margin:24px auto}.links{grid-template-columns:1fr}a.card{min-height:190px;padding:21px}}
 @media(prefers-reduced-motion:reduce){a.card{transition:none}}
 </style>
@@ -41,6 +44,12 @@ h2{font-size:23px;letter-spacing:-.7px;margin:20px 0 8px}
 <h2>교사용 경기 관리</h2>
 <p class="description">경기 결과 입력 및 운영 설정 · 관리자 Google 계정 필요</p>
 <span class="go">경기 관리하기 →</span>
+</a>
+<a class="card scoreboard" href="https://script.google.com/macros/s/AKfycbxcFvOTBazNJfrUGlG4Y1kHW3nGBer9LwdVUVjPtY6PMx3S5nkVNJKmW1GOGs4yA_1w/exec?page=scoreboard">
+<span class="symbol" aria-hidden="true">⏱</span>
+<h2>경기용 점수판</h2>
+<p class="description">경기 선택, 실시간 점수 입력 및 세트·경기 결과 저장 · 관리자 Google 계정 필요</p>
+<span class="go">점수판 실행하기 →</span>
 </a>
 </div>
 </main>
